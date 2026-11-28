@@ -47,10 +47,10 @@
               </div>
               {{ with .meta }}<div class="record-meta">{{ . }}</div>{{ end }}
               {{ if .journals }}
-              <div class="record-meta">{{ range $i, $journal := .journals }}{{ if $i }} · {{ end }}<cite>{{ $journal }}</cite>{{ end }}{{ with .journal_year }} · {{ . }}{{ end }}</div>
+              <div class="record-meta explanatory">{{ range $i, $journal := .journals }}{{ if $i }} · {{ end }}<cite>{{ $journal }}</cite>{{ end }}{{ with .journal_year }} · {{ . }}{{ end }}</div>
               {{ end }}
               {{ range .notes }}
-                <div class="record-meta">
+                <div class="record-meta explanatory">
                   <strong>{{ .label }}</strong>{{ if $zh }}：{{ else }}: {{ end }}
                   {{ if .url }}<a href="{{ .url }}">{{ .text }}</a>{{ else }}{{ .text }}{{ end }}
                 </div>

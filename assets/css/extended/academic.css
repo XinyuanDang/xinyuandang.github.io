@@ -243,3 +243,7 @@ ol.citation-list li::marker { color: #56635d; font-size: var(--record-size); }
 .academic-body a, .academic-body a:hover, .footer a { text-decoration: none; }
 .footer { background: transparent; }
 .footer a, .footer a:hover { border-bottom: 0; }
+
+
+/* Remove trailing decorative link badges from the academic page. */
+.academic-body a::after { content: none !important; display: none !important; background: none !important; }

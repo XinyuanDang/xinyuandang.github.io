@@ -431,7 +431,7 @@
     lang: zh-Hans
 - heading: Other scholarly publications
   heading_zh: 其他学术出版物
-  numbered: false
+  numbered: true
   entries:
   - year: 2026
     title: Hygrothermal material properties in probabilistic assessment of passive energy conservation measures
