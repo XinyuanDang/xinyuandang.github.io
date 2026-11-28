@@ -46,6 +46,9 @@
                 {{ if .url }}<a href="{{ .url }}">{{ .title | markdownify }}</a>{{ else }}{{ .title | markdownify }}{{ end }}
               </div>
               {{ with .meta }}<div class="record-meta">{{ . }}</div>{{ end }}
+              {{ if .journals }}
+              <div class="record-meta">{{ range $i, $journal := .journals }}{{ if $i }} · {{ end }}<cite>{{ $journal }}</cite>{{ end }}{{ with .journal_year }} · {{ . }}{{ end }}</div>
+              {{ end }}
               {{ range .notes }}
                 <div class="record-meta">
                   <strong>{{ .label }}</strong>{{ if $zh }}：{{ else }}: {{ end }}

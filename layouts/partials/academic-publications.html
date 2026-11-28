@@ -9,8 +9,8 @@
 {{ printf "<%s class=\"academic-list citation-list\">" $list | safeHTML }}
   {{ range .entries }}
   {{ $recordURL := or .doi .url }}
-  {{ with .doi }}{{ $recordURL = printf "https://doi.org/%s" . }}{{ end }}
   {{ with .cnki }}{{ $recordURL = .url }}{{ end }}
+  {{ with .doi }}{{ $recordURL = printf "https://doi.org/%s" . }}{{ end }}
   <li lang="{{ .lang }}">
     <div class="record-title">
       {{ if $recordURL }}<a href="{{ $recordURL }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}
@@ -24,7 +24,7 @@
       {{- end }}
     </div>
     <div class="record-meta">
-      {{ if .conference }}{{ if $zh }}{{ or .conference_zh .conference }}{{ else }}{{ .conference }}{{ end }}{{ else }}<cite>{{ .venue }}</cite> · {{ .year }}{{ end }}
+      {{ if .conference }}{{ .conference }}{{ else }}<cite>{{ .venue }}</cite> · {{ .year }}{{ end }}
     </div>
     {{ with .pdf }}<p class="explanatory"><a href="{{ . }}">PDF</a></p>{{ end }}
   </li>

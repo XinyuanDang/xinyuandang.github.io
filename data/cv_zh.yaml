@@ -95,50 +95,82 @@
     - title: '**转型中遗产系统的多维视角**'
       role: 特刊客座编辑
       url: https://www.sciencedirect.com/special-issue/333563/heritage-systems-in-transition-multi-dimensional-perspectives
-      meta: Global Heritage · 2026
+      journals:
+      - Global Heritage
+      journal_year: '2026'
     - title: '**建筑遗产与建成环境的韧性**'
       role: 特刊客座编辑
       url: https://www.mdpi.com/journal/buildings/special_issues/3NZ634N42T
-      meta: Buildings · 2026
+      journals:
+      - Buildings
+      journal_year: '2026'
     - title: '**基于大数据分析的城市环境前沿研究**'
       role: 特刊客座编辑
       url: https://www.mdpi.com/journal/buildings/special_issues/XO44IJ7T01
-      meta: Buildings · 2025–2026
+      journals:
+      - Buildings
+      journal_year: 2025–2026
     - title: '**建筑环境和建筑遗产的当前理论、观点和实践**'
       role: 特刊客座编辑
       url: https://accscience.com/journal/JCAU/special_issues/ctppbebh
-      meta: Journal of Chinese Architecture and Urbanism · 2024
+      journals:
+      - Journal of Chinese Architecture and Urbanism
+      journal_year: '2024'
     - title: '**建筑环境与文化遗产的先进技术与实践**'
       role: 特刊客座编辑
       url: https://accscience.com/journal/JCAU/special_issues/ATPBECH
-      meta: Journal of Chinese Architecture and Urbanism · 2023
+      journals:
+      - Journal of Chinese Architecture and Urbanism
+      journal_year: '2023'
     - role: 审稿人
       title: '**Elsevier**'
-      meta: Building and Environment · Habitat International · Journal of Building Engineering · Journal of Cleaner Production
-        · Journal of Cultural Heritage · Digital Applications in Archaeology and Cultural Heritage · Next Materials
+      journals:
+      - Building and Environment
+      - Habitat International
+      - Journal of Building Engineering
+      - Journal of Cleaner Production
+      - Journal of Cultural Heritage
+      - Digital Applications in Archaeology and Cultural Heritage
+      - Next Materials
     - role: 审稿人
       title: '**MDPI**'
-      meta: Buildings · Energies · ISPRS International Journal of Geo-Information · Sustainability · AgriEngineering
-        · Urban Science
+      journals:
+      - Buildings
+      - Energies
+      - ISPRS International Journal of Geo-Information
+      - Sustainability
+      - AgriEngineering
+      - Urban Science
     - role: 审稿人
       title: '**Springer Nature**'
-      meta: Heat and Mass Transfer · npj Heritage Science · Architecture, Structures and Construction
+      journals:
+      - Heat and Mass Transfer
+      - npj Heritage Science
+      - Architecture, Structures and Construction
     - role: 审稿人
       title: '**清华大学出版社与 Springer Nature**'
-      meta: Building Simulation
+      journals:
+      - Building Simulation
     - role: 审稿人
       title: '**Taylor & Francis**'
-      meta: Journal of Building Performance Simulation · Journal of Thermal Stresses · Heritage & Society · Sustainable
-        & Green Materials
+      journals:
+      - Journal of Building Performance Simulation
+      - Journal of Thermal Stresses
+      - Heritage & Society
+      - Sustainable & Green Materials
     - role: 审稿人
       title: '**Frontiers**'
-      meta: Frontiers in Sustainable Food Systems · Frontiers in Sociology
+      journals:
+      - Frontiers in Sustainable Food Systems
+      - Frontiers in Sociology
     - role: 审稿人
       title: '**College Publishing**'
-      meta: Journal of Green Building
+      journals:
+      - Journal of Green Building
     - role: 审稿人
       title: '**RILEM**'
-      meta: RILEM Technical Letters
+      journals:
+      - RILEM Technical Letters
   - title: 作为会议（分会场）主席或科学委员会成员
     entries:
     - role: 分会场主席
@@ -211,7 +243,7 @@
     entries:
     - title: 建筑围护结构中的热湿传递：评估与挑战
       url: https://www.ucd.ie/energy/
-      meta: UCD（都柏林大学）能源研究所 · 爱尔兰都柏林 · 2026
+      meta: 都柏林大学能源研究所 · 爱尔兰都柏林 · 2026
     - title: 热湿耦合模型的评估以及近期对砌体和气象数据的研究
       url: https://carleton.ca/
       meta: 加拿大自然资源部和卡尔顿大学 · 加拿大渥太华 · 2026

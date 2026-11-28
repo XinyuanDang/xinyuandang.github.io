@@ -39,14 +39,18 @@ body.list { background: #fbfcfa; }
     font-size: 1.15rem;
     font-weight: 700;
     margin-bottom: 1.25rem;
+    padding-left: calc(0.55rem + 2px);
 }
 
-.academic-toc ul,
-.academic-list,
+.academic-toc > ul,
+.academic-body ul.academic-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
 
 .academic-toc ul {
     border-left: 2px solid #80928a;
-    padding-left: 0.65rem;
 }
 
 .academic-toc li a {
@@ -110,7 +114,7 @@ body.list { background: #fbfcfa; }
 }
 
 .academic-section h2 {
-    font-size: clamp(1.42rem, 3.3vw, 2.14rem);
+    font-size: clamp(1.34rem, 2vw, 1.58rem);
     font-weight: 700;
     letter-spacing: -0.025em;
     line-height: 1.2;
@@ -124,13 +128,13 @@ body.list { background: #fbfcfa; }
     margin: 1.15rem 0 0.35rem;
 }
 
-.academic-list > li { padding-block: 0.44rem; }
+.academic-list > li { padding-block: 0.31rem; }
 .record-title { font-size: var(--record-size); font-weight: 680; line-height: 1.36; overflow-wrap: anywhere; }
 .record-title a:hover { color: var(--darkcolor); text-decoration: none; text-underline-offset: 0.2em; }
 .record-meta { color: #53615c; font-size: var(--record-size); line-height: 1.36; margin-top: 0.12rem; overflow-wrap: anywhere; }
 .record-meta sup { font-size: 0.78em; line-height: 0; margin-inline-start: 0.075em; }
 .record-meta cite { font-style: italic; }
-.citation-list > li { padding-block: 0.77rem; }
+.citation-list > li { padding-block: 0.59rem; }
 .citation-legend { display: flex; flex-wrap: wrap; gap: 0.25rem 1.3rem; color: #53615c; font-size: 0.9rem; }
 .record-links { display: flex; flex-wrap: wrap; gap: 0.2rem 1.05rem; font-size: 0.88rem; margin-top: 0.24rem; }
 .academic-home :focus-visible { outline: 2px solid var(--darkcolor); outline-offset: 3px; }
@@ -143,7 +147,6 @@ body.list { background: #fbfcfa; }
         background: #fbfcfa;
         margin-inline: -20px;
         padding: 0 20px;
-        border-bottom: 1px solid #dbe5df;
     }
     .toc-home { position: absolute; clip-path: inset(50%); }
     .toc-home:focus-visible { clip-path: none; position: static; margin: 0.35rem 0; }
