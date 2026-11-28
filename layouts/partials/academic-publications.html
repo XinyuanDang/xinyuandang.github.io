@@ -24,7 +24,7 @@
       {{- end }}
     </div>
     <div class="record-meta">
-      {{ with .conference }}{{ . }}{{ else }}<cite>{{ .venue }}</cite> · {{ .year }}{{ end }}
+      {{ if .conference }}{{ if $zh }}{{ or .conference_zh .conference }}{{ else }}{{ .conference }}{{ end }}{{ else }}<cite>{{ .venue }}</cite> · {{ .year }}{{ end }}
     </div>
     {{ with .pdf }}<p class="explanatory"><a href="{{ . }}">PDF</a></p>{{ end }}
   </li>

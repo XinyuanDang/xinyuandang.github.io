@@ -57,9 +57,9 @@
         Committee** and **W040** (Working Commission on Heat and Moisture Transfer in Buildings)'
       role: Member
       url: https://cibworld.org/cib-commissions/w040-heat-and-moisture-transfer-in-buildings/
-    - title: '**UKCMB** (UK Centre for Moisture in Buildings) and **TWG 1** (Technical Working Group on Monitoring and
-        Modelling of Moisture in Buildings)'
-      role: Affiliate and member
+    - title: '**UKCMB** (UK Centre for Moisture in Buildings) and Member · **TWG 1** (Technical Working Group on Monitoring
+        and Modelling of Moisture in Buildings)'
+      role: Affiliate
       url: https://ukcmb.org/?team=xinyuan-dang
   - title: As Professional Member
     entries:
@@ -78,7 +78,7 @@
     - title: '**ASC** (Architectural Society of China)'
       role: Member
       url: https://www.chinaasc.org/
-    - title: '**UCD Energy Institute** (University College Dublin)'
+    - title: '**UCD** (University College Dublin) **Energy Institute**'
       role: Member
       url: https://www.ucd.ie/energy/
     - title: '**Hangzhou International Urbanology Research Center** and **Zhejiang Urban Governance Studies Center**'
@@ -116,55 +116,32 @@
       url: https://accscience.com/journal/JCAU/special_issues/ATPBECH
       meta: Journal of Chinese Architecture and Urbanism · 2023
     - role: Reviewer
-      title: '**Building and Environment**'
+      title: '**Elsevier**'
+      meta: Building and Environment · Habitat International · Journal of Building Engineering · Journal of Cleaner Production
+        · Journal of Cultural Heritage · Digital Applications in Archaeology and Cultural Heritage · Next Materials
     - role: Reviewer
-      title: '**Building Simulation**'
+      title: '**MDPI**'
+      meta: Buildings · Energies · ISPRS International Journal of Geo-Information · Sustainability · AgriEngineering
+        · Urban Science
     - role: Reviewer
-      title: '**Buildings**'
+      title: '**Springer Nature**'
+      meta: Heat and Mass Transfer · npj Heritage Science · Architecture, Structures and Construction
     - role: Reviewer
-      title: '**Energies**'
+      title: '**Tsinghua University Press and Springer Nature**'
+      meta: Building Simulation
     - role: Reviewer
-      title: '**Frontiers in Sustainable Food Systems**'
+      title: '**Taylor & Francis**'
+      meta: Journal of Building Performance Simulation · Journal of Thermal Stresses · Heritage & Society · Sustainable
+        & Green Materials
     - role: Reviewer
-      title: '**Habitat International**'
+      title: '**Frontiers**'
+      meta: Frontiers in Sustainable Food Systems · Frontiers in Sociology
     - role: Reviewer
-      title: '**Heat and Mass Transfer**'
+      title: '**College Publishing**'
+      meta: Journal of Green Building
     - role: Reviewer
-      title: '**ISPRS International Journal of Geo-Information**'
-    - role: Reviewer
-      title: '**Journal of Building Engineering**'
-    - role: Reviewer
-      title: '**Journal of Building Performance Simulation**'
-    - role: Reviewer
-      title: '**Journal of Cleaner Production**'
-    - role: Reviewer
-      title: '**Journal of Cultural Heritage**'
-    - role: Reviewer
-      title: '**Journal of Green Building**'
-    - role: Reviewer
-      title: '**Journal of Thermal Stresses**'
-    - role: Reviewer
-      title: '**npj Heritage Science**'
-    - role: Reviewer
-      title: '**Sustainability**'
-    - role: Reviewer
-      title: '**AgriEngineering**'
-    - role: Reviewer
-      title: '**Digital Applications in Archaeology and Cultural Heritage**'
-    - role: Reviewer
-      title: '**Frontiers in Sociology**'
-    - role: Reviewer
-      title: '**Next Materials**'
-    - role: Reviewer
-      title: '**Urban Science**'
-    - role: Reviewer
-      title: '**RILEM Technical Letters**'
-    - role: Reviewer
-      title: '**Heritage & Society**'
-    - role: Reviewer
-      title: '**Architecture, Structures and Construction**'
-    - role: Reviewer
-      title: '**Sustainable & Green Materials**'
+      title: '**RILEM**'
+      meta: RILEM Technical Letters
   - title: As Conference (Session) Chair or Scientific Committee Member
     entries:
     - role: Session Chair
@@ -245,7 +222,7 @@
     entries:
     - title: 'Heat and moisture transfer in building envelope: assessment and challenges'
       url: https://www.ucd.ie/energy/
-      meta: UCD Energy Institute (University College Dublin) · Dublin, Ireland · 2026
+      meta: UCD (University College Dublin) Energy Institute · Dublin, Ireland · 2026
     - title: Quality assessment of hygrothermal modelling and recent studies on masonry and climate datasets
       url: https://carleton.ca/
       meta: Natural Resources Canada and Carleton University · Ottawa, Canada · 2026

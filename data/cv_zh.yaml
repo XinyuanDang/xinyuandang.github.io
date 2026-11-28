@@ -55,8 +55,8 @@
     - title: '**CIB**（国际建筑和建设研究及创新委员会）**未来领袖委员会**与 **W040**（建筑热湿传递工作委员会）'
       role: 成员
       url: https://cibworld.org/cib-commissions/w040-heat-and-moisture-transfer-in-buildings/
-    - title: '**UKCMB**（英国建筑水分研究学会）及 **TWG1**（水分监测和数值模拟技术委员会）'
-      role: 委员及成员
+    - title: '**UKCMB**（英国建筑水分研究学会）及成员 · **TWG 1**（水分监测和数值模拟技术委员会）'
+      role: 委员
       url: https://ukcmb.org/?team=xinyuan-dang
   - title: 作为专业成员
     entries:
@@ -113,55 +113,32 @@
       url: https://accscience.com/journal/JCAU/special_issues/ATPBECH
       meta: Journal of Chinese Architecture and Urbanism · 2023
     - role: 审稿人
-      title: '**Building and Environment**'
+      title: '**Elsevier**'
+      meta: Building and Environment · Habitat International · Journal of Building Engineering · Journal of Cleaner Production
+        · Journal of Cultural Heritage · Digital Applications in Archaeology and Cultural Heritage · Next Materials
     - role: 审稿人
-      title: '**Building Simulation**'
+      title: '**MDPI**'
+      meta: Buildings · Energies · ISPRS International Journal of Geo-Information · Sustainability · AgriEngineering
+        · Urban Science
     - role: 审稿人
-      title: '**Buildings**'
+      title: '**Springer Nature**'
+      meta: Heat and Mass Transfer · npj Heritage Science · Architecture, Structures and Construction
     - role: 审稿人
-      title: '**Energies**'
+      title: '**清华大学出版社与 Springer Nature**'
+      meta: Building Simulation
     - role: 审稿人
-      title: '**Frontiers in Sustainable Food Systems**'
+      title: '**Taylor & Francis**'
+      meta: Journal of Building Performance Simulation · Journal of Thermal Stresses · Heritage & Society · Sustainable
+        & Green Materials
     - role: 审稿人
-      title: '**Habitat International**'
+      title: '**Frontiers**'
+      meta: Frontiers in Sustainable Food Systems · Frontiers in Sociology
     - role: 审稿人
-      title: '**Heat and Mass Transfer**'
+      title: '**College Publishing**'
+      meta: Journal of Green Building
     - role: 审稿人
-      title: '**ISPRS International Journal of Geo-Information**'
-    - role: 审稿人
-      title: '**Journal of Building Engineering**'
-    - role: 审稿人
-      title: '**Journal of Building Performance Simulation**'
-    - role: 审稿人
-      title: '**Journal of Cleaner Production**'
-    - role: 审稿人
-      title: '**Journal of Cultural Heritage**'
-    - role: 审稿人
-      title: '**Journal of Green Building**'
-    - role: 审稿人
-      title: '**Journal of Thermal Stresses**'
-    - role: 审稿人
-      title: '**npj Heritage Science**'
-    - role: 审稿人
-      title: '**Sustainability**'
-    - role: 审稿人
-      title: '**AgriEngineering**'
-    - role: 审稿人
-      title: '**Digital Applications in Archaeology and Cultural Heritage**'
-    - role: 审稿人
-      title: '**Frontiers in Sociology**'
-    - role: 审稿人
-      title: '**Next Materials**'
-    - role: 审稿人
-      title: '**Urban Science**'
-    - role: 审稿人
-      title: '**RILEM Technical Letters**'
-    - role: 审稿人
-      title: '**Heritage & Society**'
-    - role: 审稿人
-      title: '**Architecture, Structures and Construction**'
-    - role: 审稿人
-      title: '**Sustainable & Green Materials**'
+      title: '**RILEM**'
+      meta: RILEM Technical Letters
   - title: 作为会议（分会场）主席或科学委员会成员
     entries:
     - role: 分会场主席
@@ -234,7 +211,7 @@
     entries:
     - title: 建筑围护结构中的热湿传递：评估与挑战
       url: https://www.ucd.ie/energy/
-      meta: UCD Energy Institute（都柏林大学能源研究所） · 爱尔兰都柏林 · 2026
+      meta: UCD（都柏林大学）能源研究所 · 爱尔兰都柏林 · 2026
     - title: 热湿耦合模型的评估以及近期对砌体和气象数据的研究
       url: https://carleton.ca/
       meta: 加拿大自然资源部和卡尔顿大学 · 加拿大渥太华 · 2026

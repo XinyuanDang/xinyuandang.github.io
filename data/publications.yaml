@@ -327,8 +327,10 @@
     - Oliver Kinnane
     status: Accepted
     url: https://eehb2026.sciencesconf.org/program?lang=en
-    conference: EEHB 2026 (Energy Efficiency in Historic Buildings) · Strasbourg, France · 2026
+    conference: EEHB 2026 (6th International Conference on Energy Efficiency in Historic Buildings) · Strasbourg, France
+      · 2026
     lang: en
+    conference_zh: EEHB 2026（第六届历史建筑能效国际会议） · Strasbourg, France · 2026
   - year: 2026
     title: 'One-dimensional Homogenization in Hygrothermal Modeling of Historic Masonry: Evaluating a Generic Numerical
       Experiment Approach'
@@ -351,8 +353,9 @@
     - Hans Janssen
     - Staf Roels
     doi: 10.1088/1742-6596/3302/1/012018
-    conference: NSB 2026 (13th Nordic Symposium on Building Physics) · Tampere, Finland · 2026
+    conference: NSB 2026 (14th Nordic Symposium on Building Physics) · Tampere, Finland · 2026
     lang: en
+    conference_zh: NSB 2026（第十四届北欧建筑物理研讨会） · Tampere, Finland · 2026
   - year: 2026
     title: Impact of Implementation Approaches for Moisture Transfer Properties in the Hygroscopic Range
     authors:
@@ -378,8 +381,9 @@
     - Hans Janssen
     - Staf Roels
     doi: 10.1088/1742-6596/2654/1/012040
-    conference: NSB 2023 (Nordic Symposium on Building Physics) · Aalborg, Denmark · 2023
+    conference: NSB 2023 (13th Nordic Symposium on Building Physics) · Aalborg, Denmark · 2023
     lang: en
+    conference_zh: NSB 2023（第十三届北欧建筑物理研讨会） · Aalborg, Denmark · 2023
   - year: 2023
     title: Comparative simulations on hygrothermal performance of calcium silicate and wood fiber as capillary active
       internal insulation materials
@@ -411,8 +415,9 @@
     - Changchang Xia
     - Ma Yan
     doi: 10.1051/matecconf/201928202060
-    conference: CESBP 2019 (Central European Symposium on Building Physics) · Prague, Czech Republic · 2019
+    conference: CESBP 2019 (4th Central European Symposium on Building Physics) · Prague, Czech Republic · 2019
     lang: en
+    conference_zh: CESBP 2019（第四届中欧建筑物理研讨会） · Prague, Czech Republic · 2019
   - year: 2017
     title: 旧传统与新语境的融合：提取文化基因激活传统空间——以皖南古村落为例
     authors:

@@ -24,7 +24,7 @@
            width="{{ .imageWidth }}" height="{{ .imageHeight }}">
       {{ end }}
       <div>
-        <h1 lang="en">Dr. Xinyuan Dang</h1>
+        <h1>{{ cond $zh "党新元 博士" "Dr. Xinyuan Dang" }}</h1>
         {{ partial "social_icons.html" (dict) }}
       </div>
     </header>

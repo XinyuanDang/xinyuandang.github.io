@@ -20,7 +20,7 @@ body.list { background: #fbfcfa; }
 
 .academic-home {
     display: grid;
-    grid-template-columns: clamp(150px, 14vw, 205px) minmax(0, 1fr);
+    grid-template-columns: max-content minmax(0, 1fr);
     gap: clamp(25px, 3.2vw, 55px);
     align-items: start;
 }
@@ -45,7 +45,7 @@ body.list { background: #fbfcfa; }
 .academic-list,
 
 .academic-toc ul {
-    border-left: 1px solid #dbe5df;
+    border-left: 2px solid #80928a;
     padding-left: 0.65rem;
 }
 
@@ -106,7 +106,6 @@ body.list { background: #fbfcfa; }
 .academic-section {
     scroll-margin-top: 1.25rem;
     margin-block: clamp(30px, 4vw, 58px);
-    border-top: 1px solid #dbe5df;
     padding-top: clamp(16px, 3vw, 28px);
 }
 
@@ -125,14 +124,13 @@ body.list { background: #fbfcfa; }
     margin: 1.15rem 0 0.35rem;
 }
 
-.academic-list > li { padding-block: 0.54rem; }
-.academic-list > li + li { border-top: 1px solid #e9eeeb; }
+.academic-list > li { padding-block: 0.44rem; }
 .record-title { font-size: var(--record-size); font-weight: 680; line-height: 1.36; overflow-wrap: anywhere; }
-.record-title a:hover { color: var(--darkcolor); text-decoration: underline; text-underline-offset: 0.2em; }
+.record-title a:hover { color: var(--darkcolor); text-decoration: none; text-underline-offset: 0.2em; }
 .record-meta { color: #53615c; font-size: var(--record-size); line-height: 1.36; margin-top: 0.12rem; overflow-wrap: anywhere; }
 .record-meta sup { font-size: 0.78em; line-height: 0; margin-inline-start: 0.075em; }
 .record-meta cite { font-style: italic; }
-.citation-list > li { padding-block: 0.95rem; }
+.citation-list > li { padding-block: 0.77rem; }
 .citation-legend { display: flex; flex-wrap: wrap; gap: 0.25rem 1.3rem; color: #53615c; font-size: 0.9rem; }
 .record-links { display: flex; flex-wrap: wrap; gap: 0.2rem 1.05rem; font-size: 0.88rem; margin-top: 0.24rem; }
 .academic-home :focus-visible { outline: 2px solid var(--darkcolor); outline-offset: 3px; }
@@ -201,7 +199,7 @@ body.list { background: #fbfcfa; }
 }
 .language-switch a {
     color: var(--darkcolor);
-    text-decoration: underline;
+    text-decoration: none;
     text-underline-offset: 0.2em;
 }
 .language-switch [aria-current] { font-weight: 650; }
@@ -225,7 +223,7 @@ body.list { background: #fbfcfa; }
 }
 .academic-list p.explanatory { margin-top: 0.15rem; }
 .record-meta a, .explanatory a {
-    text-decoration: underline;
+    text-decoration: none;
     text-underline-offset: 0.18em;
 }
 
@@ -237,3 +235,7 @@ ol.citation-list li { padding-inline-start: 0.25rem; }
 ol.citation-list li::marker { color: #56635d; font-size: var(--record-size); }
 
 .record-title-with-role { font-weight: 400; }
+
+.academic-toc li a { white-space: nowrap; }
+.academic-body a, .academic-body a:hover, .footer a { text-decoration: none; }
+.footer a { border-bottom: 0; }
