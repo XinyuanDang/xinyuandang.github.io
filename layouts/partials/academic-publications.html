@@ -1,0 +1,33 @@
+{{ $zh := eq site.Language.Lang "zh" }}
+<p class="citation-legend">
+  <span><b>*</b> {{ cond $zh "通讯作者" "Corresponding author" }}</span>
+  <span><b>†</b> {{ cond $zh "共同第一作者" "Equal first authorship" }}</span>
+</p>
+{{ range hugo.Data.publications }}
+{{ $list := cond .numbered "ol" "ul" }}
+<h3>{{ cond $zh .heading_zh .heading }}</h3>
+{{ printf "<%s class=\"academic-list citation-list\">" $list | safeHTML }}
+  {{ range .entries }}
+  {{ $recordURL := or .doi .url }}
+  {{ with .doi }}{{ $recordURL = printf "https://doi.org/%s" . }}{{ end }}
+  {{ with .cnki }}{{ $recordURL = .url }}{{ end }}
+  <li lang="{{ .lang }}">
+    <div class="record-title">
+      {{ if $recordURL }}<a href="{{ $recordURL }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}
+    </div>
+    <div class="record-meta citation-authors">
+      {{ range $index, $author := .authors -}}
+        {{- if $index }}{{ ", " }}{{ end -}}
+        {{- $name := strings.TrimRight "*†" $author -}}
+        {{- if in (slice "Xinyuan Dang" "党新元") $name }}<strong>{{ $name }}</strong>{{ else }}{{ $name }}{{ end -}}
+        {{- with strings.TrimPrefix $name $author }}<sup>{{ . }}</sup>{{ end -}}
+      {{- end }}
+    </div>
+    <div class="record-meta">
+      {{ with .conference }}{{ . }}{{ else }}<cite>{{ .venue }}</cite> · {{ .year }}{{ end }}
+    </div>
+    {{ with .pdf }}<p class="explanatory"><a href="{{ . }}">PDF</a></p>{{ end }}
+  </li>
+  {{ end }}
+{{ printf "</%s>" $list | safeHTML }}
+{{ end }}

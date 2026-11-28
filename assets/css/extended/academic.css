@@ -1,0 +1,239 @@
+:root {
+    --darkcolor: #285c52;
+    --lightcolor: #e1eee8;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    background: #fbfcfa;
+    font-family: var(--academic-font);
+    line-height: 1.65;
+}
+
+body.list { background: #fbfcfa; }
+
+.main:has(.academic-home) {
+    max-width: 1560px;
+    padding: 0 clamp(20px, 3.4vw, 58px);
+}
+
+.academic-home {
+    display: grid;
+    grid-template-columns: clamp(150px, 14vw, 205px) minmax(0, 1fr);
+    gap: clamp(25px, 3.2vw, 55px);
+    align-items: start;
+}
+
+.academic-toc {
+    position: sticky;
+    top: 2rem;
+    padding-bottom: 1rem;
+    max-height: calc(100dvh - 3rem);
+    overflow: auto;
+}
+
+.toc-home {
+    display: inline-block;
+    color: var(--darkcolor);
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 1.25rem;
+}
+
+.academic-toc ul,
+.academic-list,
+
+.academic-toc ul {
+    border-left: 1px solid #dbe5df;
+    padding-left: 0.65rem;
+}
+
+.academic-toc li a {
+    display: block;
+    border-radius: 5px;
+    padding: 0.36rem 0.55rem;
+    color: #465651;
+    font-size: 0.89rem;
+    line-height: 1.35;
+}
+
+.academic-toc li a:hover,
+.academic-toc li a[aria-current="location"] {
+    color: var(--darkcolor);
+    background: var(--lightcolor);
+}
+
+.academic-body {
+    position: relative;
+    padding-top: 3.2rem;
+    min-width: 0;
+}
+
+.academic-intro {
+    display: flex;
+    align-items: center;
+    gap: clamp(16px, 4vw, 33px);
+}
+
+.academic-intro img {
+    display: block;
+    width: clamp(82px, 13vw, 120px);
+    height: auto;
+    border-radius: 9px;
+}
+
+
+
+
+.academic-intro .social-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.52rem;
+    padding: 0;
+    margin-top: 0.65rem;
+}
+
+.academic-intro .social-icons a {
+    margin: 0;
+    padding: 0.3rem;
+}
+
+.academic-intro .social-icons svg { width: 20px; height: 20px; }
+.academic-intro a:hover { color: var(--darkcolor); }
+
+
+.academic-section {
+    scroll-margin-top: 1.25rem;
+    margin-block: clamp(30px, 4vw, 58px);
+    border-top: 1px solid #dbe5df;
+    padding-top: clamp(16px, 3vw, 28px);
+}
+
+.academic-section h2 {
+    font-size: clamp(1.42rem, 3.3vw, 2.14rem);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1.2;
+    margin-bottom: 0.8rem;
+}
+
+.academic-section h3 {
+    color: var(--darkcolor);
+    font-size: 1.19rem;
+    font-weight: 650;
+    margin: 1.15rem 0 0.35rem;
+}
+
+.academic-list > li { padding-block: 0.54rem; }
+.academic-list > li + li { border-top: 1px solid #e9eeeb; }
+.record-title { font-size: var(--record-size); font-weight: 680; line-height: 1.36; overflow-wrap: anywhere; }
+.record-title a:hover { color: var(--darkcolor); text-decoration: underline; text-underline-offset: 0.2em; }
+.record-meta { color: #53615c; font-size: var(--record-size); line-height: 1.36; margin-top: 0.12rem; overflow-wrap: anywhere; }
+.record-meta sup { font-size: 0.78em; line-height: 0; margin-inline-start: 0.075em; }
+.record-meta cite { font-style: italic; }
+.citation-list > li { padding-block: 0.95rem; }
+.citation-legend { display: flex; flex-wrap: wrap; gap: 0.25rem 1.3rem; color: #53615c; font-size: 0.9rem; }
+.record-links { display: flex; flex-wrap: wrap; gap: 0.2rem 1.05rem; font-size: 0.88rem; margin-top: 0.24rem; }
+.academic-home :focus-visible { outline: 2px solid var(--darkcolor); outline-offset: 3px; }
+
+@media (max-width: 760px) {
+    .academic-home { display: block; }
+    .academic-toc {
+        top: 0;
+        z-index: 2;
+        background: #fbfcfa;
+        margin-inline: -20px;
+        padding: 0 20px;
+        border-bottom: 1px solid #dbe5df;
+    }
+    .toc-home { position: absolute; clip-path: inset(50%); }
+    .toc-home:focus-visible { clip-path: none; position: static; margin: 0.35rem 0; }
+    .academic-toc ul {
+        border: 0;
+        display: flex;
+        align-items: center;
+        width: max-content;
+        gap: 0.25rem;
+        padding: 0.48rem 0.15rem;
+    }
+    .academic-toc li a { padding: 0.5rem 0.55rem; }
+    .main:has(.academic-home) { padding-inline: 20px; }
+    .academic-body { padding-top: 3.3rem; }
+    .academic-section { scroll-margin-top: 4rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
+
+/* Keep CV text on one typographic scale in both languages. */
+@font-face {
+    font-family: "Academic PingFang";
+    src: local("PingFang SC Regular"), local("PingFangSC-Regular"), local("PingFang Regular");
+    font-weight: 400;
+}
+@font-face {
+    font-family: "Academic PingFang";
+    src: local("PingFang SC Medium"), local("PingFangSC-Medium"), local("PingFang Medium");
+    font-weight: 500 600;
+}
+@font-face {
+    font-family: "Academic PingFang";
+    src: local("PingFang SC Semibold"), local("PingFangSC-Semibold"), local("PingFang Bold");
+    font-weight: 650 900;
+}
+:root {
+    --academic-font: "Academic PingFang", "PingFang SC", "PingFang", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    --record-size: 0.94rem;
+    --note-size: 0.875rem;
+}
+
+.language-switch {
+    position: absolute;
+    top: 1rem;
+    right: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: var(--record-size);
+    color: #52615b;
+}
+.language-switch a {
+    color: var(--darkcolor);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+.language-switch [aria-current] { font-weight: 650; }
+
+.academic-intro h1 {
+    font-size: 1rem;
+    color: var(--darkcolor);
+    font-weight: 600;
+    line-height: 1.45;
+    letter-spacing: normal;
+}
+
+.academic-bio { margin-top: 1.05rem; }
+.citation-authors strong { color: #39735e; }
+
+.explanatory, .academic-list p.explanatory {
+    font-size: var(--note-size);
+    line-height: 1.42;
+    margin-inline-start: 2ch;
+    color: #53615c;
+}
+.academic-list p.explanatory { margin-top: 0.15rem; }
+.record-meta a, .explanatory a {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+}
+
+ol.citation-list {
+    list-style: decimal;
+    padding-inline-start: 2.2rem;
+}
+ol.citation-list li { padding-inline-start: 0.25rem; }
+ol.citation-list li::marker { color: #56635d; font-size: var(--record-size); }
+
+.record-title-with-role { font-weight: 400; }

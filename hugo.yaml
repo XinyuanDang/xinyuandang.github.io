@@ -1,0 +1,39 @@
+baseURL: https://xinyuandang.github.io/
+title: Xinyuan Dang
+theme: PaperMod
+defaultContentLanguage: en
+languages:
+  en:
+    locale: en
+    label: English
+    weight: 1
+  zh:
+    locale: zh-Hans
+    label: 中文
+    title: 党新元
+    weight: 2
+enableRobotsTXT: true
+disableKinds: [taxonomy, term]
+params:
+  description: Academic website of Xinyuan Dang, a building physics researcher at University College Dublin working on hygrothermal modelling and built heritage.
+  author: Xinyuan Dang
+  defaultTheme: light
+  disableThemeToggle: true
+  disableScrollToTop: true
+  disableAnchoredHeadings: true
+  ShowBreadCrumbs: false
+  hideMeta: true
+  assets:
+    disableScrollBarStyle: true
+  profileMode:
+    imageUrl: portrait.jpg
+    imageTitle: Portrait of Xinyuan Dang
+    imageWidth: 128
+    imageHeight: 156
+  socialIcons:
+    - {name: Email, url: "mailto:dangxinyuan1994@gmail.com"}
+    - {name: Google Scholar, url: "https://scholar.google.com/citations?user=qjqh3dgAAAAJ"}
+    - {name: ORCID, url: "https://orcid.org/0000-0002-0113-4962"}
+    - {name: LinkedIn, url: "https://www.linkedin.com/in/xinyuan-dang-b83327249/"}
+    - {name: ResearchGate, url: "https://www.researchgate.net/profile/Xinyuan-Dang"}
+    - {name: Instagram, url: "https://www.instagram.com/xinyuan_photography_kelvin/"}

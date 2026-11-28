@@ -1,0 +1,339 @@
+- id: education
+  title: 教育和学术背景
+  groups:
+  - entries:
+    - title: 博士后
+      url: https://people.ucd.ie/xinyuan.dang
+      meta: 爱尔兰 · 都柏林大学 · 建筑规划与环境政策（建筑） · 2026–至今
+      notes:
+      - label: 主题
+        text: 爱尔兰历史建筑墙体材料的热湿性能表征与建模
+      - label: 合作导师
+        text: Oliver Kinnane
+    - title: 博士
+      url: https://research.kuleuven.be/doctoraldefences/en/3E211019
+      meta: 比利时 · 荷语鲁汶大学 · 土木工程（建筑物理与可持续性设计） · 2021–2025
+      notes:
+      - label: 主题
+        text: 建筑构件热湿气耦合传递计算模型效度验证
+        url: https://research.kuleuven.be/doctoraldefences/en/3E211019
+      - label: 导师
+        text: Staf Roels & Hans Janssen
+    - title: 硕士
+      url: https://www.seu.edu.cn/
+      meta: 中国 · 东南大学 · 建筑学（建筑技术科学） · 2017–2020
+      notes:
+      - label: 主题
+        text: 建筑墙体缝隙空气渗透霉菌滋生风险研究
+        url: https://oversea.cnki.net/kcms2/article/abstract?v=YUPfUnQh1NIcMiPX7ghqETnSCKQPwC8zmkmW8rv2ESfK3Dm4KY8eWDpdES8XhTz-JcL6t-FlCzaXB7upm06xbRnQ1MwT2yR8buvPUnffPrg7awZzCD1PV5O7tpBMwIFJnrOFafnqIwYB4u4h7E3pZTl9_MoLdYNUx2HSK9XOyOEXaqNMyCK4v_LvGsFm46ZR&uniplatform=OVERSEA&language=CHS
+      - label: 导师
+        text: Shuichi Hokoi
+    - title: 交换
+      url: https://www.kyoto-u.ac.jp/en
+      meta: 日本 · 京都大学 · 建筑学（建筑环境工学） · 2019
+      notes:
+      - label: 主题
+        text: 建筑墙体热湿传递数值分析
+      - label: 导师
+        text: Ogura Daisuke
+    - title: 学士
+      url: https://en.hhu.edu.cn/
+      meta: 中国 · 河海大学 · 土木工程（结构工程） · 2013–2017
+- id: employment
+  title: 工作经历
+  groups:
+  - entries:
+    - title: 建筑师
+      url: https://www.gdadri.com/
+      meta: 广东省建筑设计研究院有限公司 · 2020–2021
+      detail: 参与江门幼师校园（二期）初步设计等项目。
+- id: academic-engagement
+  title: 学术兼职
+  groups:
+  - title: 作为科学／技术委员会成员
+    entries:
+    - title: '**CIB**（国际建筑和建设研究及创新委员会）**未来领袖委员会**与 **W040**（建筑热湿传递工作委员会）'
+      role: 成员
+      url: https://cibworld.org/cib-commissions/w040-heat-and-moisture-transfer-in-buildings/
+    - title: '**UKCMB**（英国建筑水分研究学会）及 **TWG1**（水分监测和数值模拟技术委员会）'
+      role: 委员及成员
+      url: https://ukcmb.org/?team=xinyuan-dang
+  - title: 作为专业成员
+    entries:
+    - title: '**ICOMOS**（国际古迹遗址理事会）'
+      role: 新兴专业人士
+      url: https://www.icomos.org/
+    - title: '**IABP**（国际建筑物理学会）'
+      role: 会员
+      url: https://www.iabp.org/
+    - title: '**YOCOCU**（文化遗产保护青年组织）'
+      role: 会员
+      url: https://www.yococu.com/en/
+    - title: '**Europa Nostra**（欧洲文化遗产联合会）'
+      role: 会员
+      url: https://www.europanostra.org/
+    - title: '**中国建筑学会**'
+      role: 会员
+      url: https://www.chinaasc.org/
+    - title: '**都柏林大学能源研究所**'
+      role: 成员
+      url: https://www.ucd.ie/energy/
+    - title: '**杭州国际城市学研究中心 · 浙江省城市治理研究中心**'
+      role: 客座研究员
+      url: https://www.urbanchina.org.cn/
+  - title: 作为期刊编辑和审稿人
+    entries:
+    - title: '**Global Heritage**'
+      role: 编委
+      url: https://www.sciencedirect.com/journal/global-heritage/about/editorial-board
+    - title: '**Architecture**'
+      role: 编委
+      url: https://www.mdpi.com/journal/architecture/news-and-conferences/news/17815
+    - title: '**Journal of Chinese Architecture and Urbanism**'
+      role: 编委
+      url: https://www.accscience.com/journal/JCAU/about/editorial_board
+    - title: '**转型中遗产系统的多维视角**'
+      role: 特刊客座编辑
+      url: https://www.sciencedirect.com/special-issue/333563/heritage-systems-in-transition-multi-dimensional-perspectives
+      meta: Global Heritage · 2026
+    - title: '**建筑遗产与建成环境的韧性**'
+      role: 特刊客座编辑
+      url: https://www.mdpi.com/journal/buildings/special_issues/3NZ634N42T
+      meta: Buildings · 2026
+    - title: '**基于大数据分析的城市环境前沿研究**'
+      role: 特刊客座编辑
+      url: https://www.mdpi.com/journal/buildings/special_issues/XO44IJ7T01
+      meta: Buildings · 2025–2026
+    - title: '**建筑环境和建筑遗产的当前理论、观点和实践**'
+      role: 特刊客座编辑
+      url: https://accscience.com/journal/JCAU/special_issues/ctppbebh
+      meta: Journal of Chinese Architecture and Urbanism · 2024
+    - title: '**建筑环境与文化遗产的先进技术与实践**'
+      role: 特刊客座编辑
+      url: https://accscience.com/journal/JCAU/special_issues/ATPBECH
+      meta: Journal of Chinese Architecture and Urbanism · 2023
+    - role: 审稿人
+      title: '**Building and Environment**'
+    - role: 审稿人
+      title: '**Building Simulation**'
+    - role: 审稿人
+      title: '**Buildings**'
+    - role: 审稿人
+      title: '**Energies**'
+    - role: 审稿人
+      title: '**Frontiers in Sustainable Food Systems**'
+    - role: 审稿人
+      title: '**Habitat International**'
+    - role: 审稿人
+      title: '**Heat and Mass Transfer**'
+    - role: 审稿人
+      title: '**ISPRS International Journal of Geo-Information**'
+    - role: 审稿人
+      title: '**Journal of Building Engineering**'
+    - role: 审稿人
+      title: '**Journal of Building Performance Simulation**'
+    - role: 审稿人
+      title: '**Journal of Cleaner Production**'
+    - role: 审稿人
+      title: '**Journal of Cultural Heritage**'
+    - role: 审稿人
+      title: '**Journal of Green Building**'
+    - role: 审稿人
+      title: '**Journal of Thermal Stresses**'
+    - role: 审稿人
+      title: '**npj Heritage Science**'
+    - role: 审稿人
+      title: '**Sustainability**'
+    - role: 审稿人
+      title: '**AgriEngineering**'
+    - role: 审稿人
+      title: '**Digital Applications in Archaeology and Cultural Heritage**'
+    - role: 审稿人
+      title: '**Frontiers in Sociology**'
+    - role: 审稿人
+      title: '**Next Materials**'
+    - role: 审稿人
+      title: '**Urban Science**'
+    - role: 审稿人
+      title: '**RILEM Technical Letters**'
+    - role: 审稿人
+      title: '**Heritage & Society**'
+    - role: 审稿人
+      title: '**Architecture, Structures and Construction**'
+    - role: 审稿人
+      title: '**Sustainable & Green Materials**'
+  - title: 作为会议（分会场）主席或科学委员会成员
+    entries:
+    - role: 分会场主席
+      title: '**ICMB27**'
+      meta: 第四届建筑水分研究国际会议 · 比利时根特 · 2027
+      url: https://icmb27.be/
+      notes:
+      - label: 分会场
+        text: 建筑材料与围护结构的热湿模拟质量及性能评估
+    - role: 分会场主席
+      title: '**City+ 2026**'
+      meta: 第九届跨学科城市研究国际会议 · 希腊米蒂利尼 · 2026
+      url: https://www.city-plus.org/city2026mytilene-conference-programme-is-now-available/
+      notes:
+      - label: 分会场
+        text: 建筑遗产与建成环境的韧性
+    - role: 科学委员会成员
+      title: '**YOCOCU2024**'
+      meta: 第九届文化遗产保护青年组织会议 · 土耳其伊斯坦布尔 · 2024
+      url: https://www.yococu.com/en/yococu-2024-istanbul/
+- id: research-interests
+  title: 研究兴趣
+  groups:
+  - entries:
+    - title: 热湿气耦合传递数值模拟与建筑性能评估
+    - title: 遗产治理批评
+    - title: 遗产保护理论与数据驱动的保护技术
+    - title: 可持续建成环境与健康人居环境
+- id: research-projects
+  title: 研究课题
+  groups:
+  - title: 作为主持／负责人
+    entries:
+    - title: 冬季室内温湿度条件和调节行为对干眼症的影响
+      url: https://doi.org/10.1016/j.jobe.2025.114756
+      meta: 浙江省城市治理研究中心智库成果专项课题 · 2025
+      detail: 基于数据采集与统计建模，将眼科临床诊断体系与建筑湿热环境模型系统整合，构建“湿热暴露—行为调节—眼表症状”分析框架，为健康建筑室内环境提供可量化参考。
+    - title: 稳态边界条件下建筑部件热湿响应计算的跨模型效度确认研究
+      url: https://doi.org/10.1016/j.buildenv.2025.112867
+      meta: 各机构自筹资金 · 2023–2024
+      detail: 发起和组织现行热湿耦合计算软件模型间效度确认对比研究，作为欧盟 EU HAMSTAD 及国际能源署 IEA Annex 24 等合作研究的拓展和深化，协调 19 国 38 个参与团队，担任项目成果学术论文的第一和通讯作者。
+    - title: 历史砖石墙体热湿响应预测模型的信度验证
+      url: https://research.kuleuven.be/doctoraldefences/en/3E211019
+      meta: 中国国家公派留学基金委资助博士奖学金 · 2021–2025
+      detail: 系统地研究建筑热湿气耦合模型中热湿材料属性和边界条件设定的不确定性；组织了建筑热湿气耦合模型验证领域最大规模国际合作项目；作为第一作者和通讯作者，撰写了 5 篇期刊论文和 5 篇会议论文。
+  - title: 作为成员／参与人
+    entries:
+    - title: TradFabs
+      url: https://www.seai.ie/seai-research/research-database/research-projects/details/retrofit-tradfabs
+      meta: 爱尔兰可持续能源管理局国家能源研究开发和示范资助计划项目 · 2021–2027
+      detail: 开展用于评估爱尔兰砖石性能的热湿建模。
+    - title: 建筑遗产砖石表面微生物劣化的环境成因及其控制方法研究
+      url: https://www.nsfc.gov.cn/english/site_1/index.html
+      meta: 中国国家自然科学基金委面上项目 · 2019–2022
+      detail: 开展环境监测和热湿建模以评估霉菌生长情况。
+    - title: 世界灌溉工程遗产中国芍陂保护与发展
+      url: https://icid-ciid.org/award/his_details/43
+      meta: 2018–2019
+      detail: 构建古代水力景观模型和水景驳岸设计。
+    - title: 世界文化遗产曲阜三孔石碑石刻文物劣化调研
+      url: https://whc.unesco.org/en/list/704/
+      meta: 2017–2018
+      detail: 石质文物病害劣化的三维扫描和修复工艺综述。
+- id: publications
+  title: 学术出版物
+- id: presentations
+  title: 未出版论文集的演讲
+  groups:
+  - title: 受邀演讲
+    entries:
+    - title: 建筑围护结构中的热湿传递：评估与挑战
+      url: https://www.ucd.ie/energy/
+      meta: UCD Energy Institute（都柏林大学能源研究所） · 爱尔兰都柏林 · 2026
+    - title: 热湿耦合模型的评估以及近期对砌体和气象数据的研究
+      url: https://carleton.ca/
+      meta: 加拿大自然资源部和卡尔顿大学 · 加拿大渥太华 · 2026
+    - title: 材料特性的不确定性及其对墙体组件热湿性能的影响
+      url: https://cibworld.org/cib-commissions/w040-heat-and-moisture-transfer-in-buildings/
+      meta: CIB W040（国际建筑和建设研究及创新委员会建筑热湿传递技术委员会） · 芬兰坦佩雷 · 2026
+    - title: 热湿耦合数值模拟的不确定性：跨模型效度确认的启示
+      url: https://ukcmb.org/
+      meta: UKCMB TG1（英国建筑水分研究学会水分监测和数值模拟技术委员会） · 英国伦敦 · 2024
+  - title: 会议宣讲
+    entries:
+    - title: 历史建筑的气候适应性、热湿性能和能源转型：来自比利时和爱尔兰的启示
+      url: https://cityplus2026-mjt.aegean.gr/
+      meta: City+ 2026（第九届跨学科城市研究国际会议） · 希腊米蒂利尼 · 2026
+    - title: 热湿气耦合模型全球循环效度确认中的挑战与启示
+      url: https://pm.tfswufe.edu.cn/info/1046/4942.htm
+      meta: ICPGB 2025（被动式绿色建筑大会暨四川省建筑师学会年会） · 中国绵阳 · 2025
+    - title: 数字孪生作为建筑遗产虚拟永生的工具：对中国世界文化遗产数字孪生实践的综述
+      url: https://www.yococu.com/en/yococu-2022-conference/
+      meta: YOCOCU 2022（第八届文化遗产保护青年组织会议） · 德国法兰克福 · 2022
+- id: teaching
+  title: 研究指导和教学经历
+  groups:
+  - title: 课程授课
+    entries:
+    - title: 基于热湿耦合数值模拟的建筑改造决策
+      meta: 爱尔兰都柏林大学 · 建筑学本科和硕士 · 2026
+      links:
+      - label: 既有建筑改造（ARCT41270）
+        url: https://hub.ucd.ie/usis/%21W_HU_MENU.P_PUBLISH?ACYR=2027&MODULE=ARCT41270&TERMCODE=202600&p_tag=MODULE
+      - label: 建筑改造和节能改造／建筑技术 III（ARCT30090）
+        url: https://hub.ucd.ie/usis/%21W_HU_MENU.P_PUBLISH?ACYR=2026&MODULE=ARCT30090&TERMCODE=202600&p_tag=MODULE
+    - title: 从“建筑遗产保护”到“建成环境优化”
+      url: https://english.pku.edu.cn/
+      meta: 北京大学 · 文保和古建专业硕士 · 2023
+      detail: 文物保护案例评判
+  - title: 作为博士论文评审委员会成员
+    entries:
+    - title: 量化炎热潮湿气候下壮族传统吊脚楼的生态智慧和热适应性
+      url: https://www.uliege.be/cms/c_8699436/en/uliege
+      meta: 陆世登博士论文 · 比利时列日大学 · 2026–至今
+- id: public-writing
+  title: 媒体撰稿与专栏文章
+  groups:
+  - entries:
+    - title: 热湿气耦合模拟在遗产保护中的应用
+      url: https://www.zhongguowenwubao.com/portal/DigitPager/paperDetail/publishdate/2025-10-30/paperId/21966/id/109571
+      meta: 中国文物报 · 2025-10-30
+    - title: 气候变化背景下英国遗产保护与环境韧性认识与实践
+      meta: 中国文物报 · 2025-07-24
+    - title: 时代愿景 吾辈使命——遗产保护与城市发展的留学观察
+      url: https://paper.people.com.cn/rmrbhwb/images/2024-02/22/08/rmrbhwb2024022208.pdf
+      meta: 人民日报海外版 · 2024-02-22
+    - title: 从建筑本体保护到建成环境控制——《建筑保护实务：建成环境》译介
+      meta: 中国文物报 · 2023-07-21
+    - title: 佛罗伦萨：文艺复兴的传奇
+      url: https://paper.people.com.cn/hwbwap/html/2023-05/25/content_25988189.htm
+      meta: 人民日报海外版 · 2023-05-25
+    - title: 夏日瑞士的湖光山色
+      url: https://paper.people.com.cn/rmrbhwb/images/2023-04/27/08/rmrbhwb2023042708.pdf
+      meta: 人民日报海外版 · 2023-04-27
+    - title: 巴塞罗那的建筑、美食与山海
+      url: https://paper.people.com.cn/rmrbhwb/images/2023-02/23/08/rmrbhwb2023022308.pdf
+      meta: 人民日报海外版 · 2023-02-23
+    - title: 我在比利时学建筑——遗产保护跨学科研修手记
+      url: https://paper.people.com.cn/rmrbhwb/images/2022-11/03/08/rmrbhwb2022110308.pdf
+      meta: 人民日报海外版 · 2022-11-03
+- id: honours
+  title: 奖项荣誉
+  groups:
+  - entries:
+    - title: 国际会议差旅奖金
+      url: https://www.fwo.be/en/
+      meta: 比利时法兰德斯科学研究基金会（FWO） · 2024
+    - title: 博士奖学金
+      url: https://www.csc.edu.cn/
+      meta: 中国国家留学基金管理委员会 · 2021–2025
+    - title: 齐康奖学金、优秀学生干部
+      url: https://www.seu.edu.cn/
+      meta: 东南大学 · 2020
+    - title: 毕业生及学生荣誉
+      url: https://en.hhu.edu.cn/
+      meta: 河海大学 · 2014–2017
+      detail: 魅力毕业生（2017）、百年校庆杰出个人（2015）、优秀学生与优秀学生干部（2014）。
+    - title: 明星志愿者
+      url: https://www.olympics.com/en/olympic-games/nanjing-2014
+      meta: 南京青年奥林匹克运动会 · 南京团市委 · 2014
+- id: creative-work
+  title: 语言、传播及其他产出
+  groups:
+  - entries:
+    - title: 语言水平
+      meta: 雅思 7.0 · 普通话二级甲等
+    - title: 英文–中文互译
+      meta: 中国翻译协会认证助理笔译
+      detail: 联合国教科文组织亚太文化遗产管理高等教育专家论坛（南京，2018）随行翻译。
+    - title: 摄影
+      url: https://www.instagram.com/xinyuan_photography_kelvin/
+      detail: 第十四届国际真空断热材料大会（京都，2019）会议摄影。国际大学生建筑设计与数字建模竞赛暨“一带一路”运河古镇风情国际摄影大赛（2021）优秀奖。
+    - title: 机构出版物编写
+      meta: 河海大学 · 2015–2016
+      detail: 河海大学本科招生指南（2015）、土木与交通学院专业蓝皮书（2016）共同作者。

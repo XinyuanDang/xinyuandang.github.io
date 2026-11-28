@@ -1,0 +1,82 @@
+{{ define "main" }}
+{{ $zh := eq site.Language.Lang "zh" }}
+{{ $sections := cond $zh hugo.Data.cv_zh hugo.Data.cv }}
+<div class="academic-home">
+  <nav class="academic-toc" aria-label="{{ cond $zh "页面目录" "Page contents" }}">
+    <a class="toc-home" href="#top">{{ cond $zh "党新元" "Xinyuan Dang" }}</a>
+    <ul>
+      {{ range $sections }}
+      <li><a href="#{{ .id }}">{{ .title }}</a></li>
+      {{ end }}
+    </ul>
+  </nav>
+
+  <div class="academic-body">
+    <nav class="language-switch" aria-label="{{ cond $zh "语言" "Language" }}">
+      <span lang="{{ site.Language.Locale }}" aria-current="page">{{ site.Language.Label }}</span>
+      {{ range .Translations }}
+      <a lang="{{ .Language.Locale }}" hreflang="{{ .Language.Locale }}" href="{{ .RelPermalink }}">{{ .Language.Label }}</a>
+      {{ end }}
+    </nav>
+    <header class="academic-intro">
+      {{ with site.Params.profileMode }}
+      <img src="{{ .imageUrl | relURL }}" alt="{{ cond $zh "党新元照片" .imageTitle }}"
+           width="{{ .imageWidth }}" height="{{ .imageHeight }}">
+      {{ end }}
+      <div>
+        <h1 lang="en">Dr. Xinyuan Dang</h1>
+        {{ partial "social_icons.html" (dict) }}
+      </div>
+    </header>
+    <div class="academic-bio explanatory">{{ .Content }}</div>
+
+    {{ range $sections }}
+    <section class="academic-section" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
+      <h2 id="{{ .id }}-title">{{ .title }}</h2>
+      {{ if eq .id "publications" }}
+        {{ partial "academic-publications.html" $ }}
+      {{ else }}
+        {{ range .groups }}
+          {{ with .title }}<h3>{{ . }}</h3>{{ end }}
+          <ul class="academic-list">
+          {{ range .entries }}
+            <li>
+              <div class="record-title{{ with .role }} record-title-with-role{{ end }}">
+                {{ with .role }}{{ . }} · {{ end }}
+                {{ if .url }}<a href="{{ .url }}">{{ .title | markdownify }}</a>{{ else }}{{ .title | markdownify }}{{ end }}
+              </div>
+              {{ with .meta }}<div class="record-meta">{{ . }}</div>{{ end }}
+              {{ range .notes }}
+                <div class="record-meta">
+                  <strong>{{ .label }}</strong>{{ if $zh }}：{{ else }}: {{ end }}
+                  {{ if .url }}<a href="{{ .url }}">{{ .text }}</a>{{ else }}{{ .text }}{{ end }}
+                </div>
+              {{ end }}
+              {{ with .detail }}<p class="explanatory">{{ . }}</p>{{ end }}
+              {{ with .links }}
+              <p class="explanatory">
+                {{ range $i, $link := . }}{{ if $i }}{{ cond $zh "、" " and " }}{{ end }}<a href="{{ $link.url }}">{{ $link.label }}</a>{{ end }}
+              </p>
+              {{ end }}
+            </li>
+          {{ end }}
+          </ul>
+        {{ end }}
+      {{ end }}
+    </section>
+    {{ end }}
+  </div>
+</div>
+<script>
+  const languageLink = document.querySelector(".language-switch a");
+  if (languageLink) {
+    const destination = new URL(languageLink.href);
+    const updateLanguageLink = () => {
+      destination.hash = window.location.hash;
+      languageLink.href = destination.href;
+    };
+    updateLanguageLink();
+    window.addEventListener("hashchange", updateLanguageLink);
+  }
+</script>
+{{ end }}
