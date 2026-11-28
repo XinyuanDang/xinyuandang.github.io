@@ -1,0 +1,2 @@
+/* Remove trailing service badges after academic links; hierarchy notes inherit the existing explanatory style. */
+.academic-body a::after { content: none !important; display: none !important; background: none !important; }
