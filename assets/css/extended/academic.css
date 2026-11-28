@@ -238,4 +238,5 @@ ol.citation-list li::marker { color: #56635d; font-size: var(--record-size); }
 
 .academic-toc li a { white-space: nowrap; }
 .academic-body a, .academic-body a:hover, .footer a { text-decoration: none; }
-.footer a { border-bottom: 0; }
+.footer { background: transparent; }
+.footer a, .footer a:hover { border-bottom: 0; }
