@@ -247,3 +247,10 @@ ol.citation-list li::marker { color: #56635d; font-size: var(--record-size); }
 
 /* Remove trailing decorative link badges from the academic page. */
 .academic-body a::after { content: none !important; display: none !important; background: none !important; }
+
+
+.academic-contact{border-left:2px solid #80928a;margin-top:.8rem;padding:.6rem 0 .25rem .55rem}
+.academic-contact h3{color:#53615c;font-size:.82rem;font-weight:650;margin:0 0 .28rem}
+.academic-contact a{display:flex;align-items:center;gap:.45rem;white-space:nowrap;color:#465651;font-size:.81rem;line-height:1.25;padding:.24rem .45rem;text-decoration:none}
+.academic-contact a:hover{color:var(--darkcolor)}
+.academic-contact svg{display:block;width:15px;height:15px;flex:0 0 15px}

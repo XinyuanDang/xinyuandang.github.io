@@ -9,7 +9,9 @@
       - label: Topic
         text: Characterisation and modelling of hygrothermal properties of historic building walls in Ireland
       - label: Supervisors
-        text: Oliver Kinnane
+        people:
+          - name: Oliver Kinnane
+            url: https://people.ucd.ie/oliver.kinnane
     - title: PhD in Civil Engineering
       url: https://research.kuleuven.be/doctoraldefences/en/3E211019
       meta: KU Leuven, Belgium · Building Physics and Sustainable Design · 2021–2025
@@ -19,7 +21,11 @@
           components
         url: https://research.kuleuven.be/doctoraldefences/en/3E211019
       - label: Supervisors
-        text: Staf Roels & Hans Janssen
+        people:
+          - name: Staf Roels
+            url: https://www.kuleuven.be/wieiswie/en/person/00006338
+          - name: Hans Janssen
+            url: https://www.kuleuven.be/wieiswie/en/person/00014579
     - title: MSc in Architecture
       url: https://www.seu.edu.cn/
       meta: Southeast University, China · Building Technology Science · 2017–2020
@@ -28,7 +34,9 @@
         text: Evaluation of mould growth risks due to air leakage through air cavity of building walls
         url: https://oversea.cnki.net/kcms2/article/abstract?v=YUPfUnQh1NIcMiPX7ghqETnSCKQPwC8zmkmW8rv2ESfK3Dm4KY8eWDpdES8XhTz-JcL6t-FlCzaXB7upm06xbRnQ1MwT2yR8buvPUnffPrg7awZzCD1PV5O7tpBMwIFJnrOFafnqIwYB4u4h7E3pZTl9_MoLdYNUx2HSK9XOyOEXaqNMyCK4v_LvGsFm46ZR&uniplatform=OVERSEA&language=CHS
       - label: Supervisors
-        text: Shuichi Hokoi
+        people:
+          - name: Shuichi Hokoi
+            url: https://arch.seu.edu.cn/jz_en/2019/1115/c41176a410301/page.htm
     - title: Academic exchange in Architecture
       url: https://www.kyoto-u.ac.jp/en
       meta: Kyoto University, Japan · Building Environment Engineering · 2019
@@ -36,7 +44,9 @@
       - label: Topic
         text: Numerical hygrothermal simulation of building components
       - label: Supervisors
-        text: Ogura Daisuke
+        people:
+          - name: Ogura Daisuke
+            url: https://kdb.iimc.kyoto-u.ac.jp/profile/en.6436a12607fcc4a4.html
     - title: BSc in Civil Engineering
       url: https://en.hhu.edu.cn/
       meta: Hohai University, China · Structural Engineering · 2013–2017
@@ -149,6 +159,7 @@
       journals:
       - Heat and Mass Transfer
       - npj Heritage Science
+      - Discover Applied Sciences
       - Architecture, Structures and Construction
     - role: Reviewer
       title: '**Tsinghua University Press and Springer Nature**'

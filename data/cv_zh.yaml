@@ -9,7 +9,9 @@
       - label: 主题
         text: 爱尔兰历史建筑墙体材料的热湿性能表征与建模
       - label: 合作导师
-        text: Oliver Kinnane
+        people:
+          - name: Oliver Kinnane
+            url: https://people.ucd.ie/oliver.kinnane
     - title: 博士
       url: https://research.kuleuven.be/doctoraldefences/en/3E211019
       meta: 比利时 · 荷语鲁汶大学 · 土木工程（建筑物理与可持续性设计） · 2021–2025
@@ -18,7 +20,11 @@
         text: 建筑构件热湿气耦合传递计算模型效度验证
         url: https://research.kuleuven.be/doctoraldefences/en/3E211019
       - label: 导师
-        text: Staf Roels & Hans Janssen
+        people:
+          - name: Staf Roels
+            url: https://www.kuleuven.be/wieiswie/en/person/00006338
+          - name: Hans Janssen
+            url: https://www.kuleuven.be/wieiswie/en/person/00014579
     - title: 硕士
       url: https://www.seu.edu.cn/
       meta: 中国 · 东南大学 · 建筑学（建筑技术科学） · 2017–2020
@@ -27,7 +33,9 @@
         text: 建筑墙体缝隙空气渗透霉菌滋生风险研究
         url: https://oversea.cnki.net/kcms2/article/abstract?v=YUPfUnQh1NIcMiPX7ghqETnSCKQPwC8zmkmW8rv2ESfK3Dm4KY8eWDpdES8XhTz-JcL6t-FlCzaXB7upm06xbRnQ1MwT2yR8buvPUnffPrg7awZzCD1PV5O7tpBMwIFJnrOFafnqIwYB4u4h7E3pZTl9_MoLdYNUx2HSK9XOyOEXaqNMyCK4v_LvGsFm46ZR&uniplatform=OVERSEA&language=CHS
       - label: 导师
-        text: Shuichi Hokoi
+        people:
+          - name: Shuichi Hokoi
+            url: https://arch.seu.edu.cn/jz_en/2019/1115/c41176a410301/page.htm
     - title: 交换
       url: https://www.kyoto-u.ac.jp/en
       meta: 日本 · 京都大学 · 建筑学（建筑环境工学） · 2019
@@ -35,7 +43,9 @@
       - label: 主题
         text: 建筑墙体热湿传递数值分析
       - label: 导师
-        text: Ogura Daisuke
+        people:
+          - name: Ogura Daisuke
+            url: https://kdb.iimc.kyoto-u.ac.jp/profile/en.6436a12607fcc4a4.html
     - title: 学士
       url: https://en.hhu.edu.cn/
       meta: 中国 · 河海大学 · 土木工程（结构工程） · 2013–2017
@@ -146,6 +156,7 @@
       journals:
       - Heat and Mass Transfer
       - npj Heritage Science
+      - Discover Applied Sciences
       - Architecture, Structures and Construction
     - role: 审稿人
       title: '**清华大学出版社与 Springer Nature**'

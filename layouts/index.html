@@ -9,6 +9,18 @@
       <li><a href="#{{ .id }}">{{ .title }}</a></li>
       {{ end }}
     </ul>
+    <div class="academic-contact" aria-label="{{ cond $zh "联系方式" "Contact" }}">
+      <h3>{{ cond $zh "联系方式" "Contact" }}</h3>
+      {{ range site.Params.socialIcons }}
+        {{ $label := .name }}
+        {{ if $zh }}
+          {{ if eq .name "Email" }}{{ $label = "dangxinyuan1994[at]gmail.com" }}
+          {{ else if eq .name "Google Scholar" }}{{ $label = "谷歌学术" }}
+          {{ else if eq .name "LinkedIn" }}{{ $label = "领英" }}{{ end }}
+        {{ end }}
+        <a href="{{ .url | safeURL }}" aria-label="{{ $label }}" title="{{ $label }}">{{ partial "svg.html" . }}<span>{{ $label }}</span></a>
+      {{ end }}
+    </div>
   </nav>
 
   <div class="academic-body">
@@ -52,7 +64,7 @@
               {{ range .notes }}
                 <div class="record-meta explanatory">
                   <strong>{{ .label }}</strong>{{ if $zh }}：{{ else }}: {{ end }}
-                  {{ if .url }}<a href="{{ .url }}">{{ .text }}</a>{{ else }}{{ .text }}{{ end }}
+                  {{ if .people }}{{ range $i, $person := .people }}{{ if $i }} &amp; {{ end }}<a href="{{ $person.url }}">{{ $person.name }}</a>{{ end }}{{ else if .url }}<a href="{{ .url }}">{{ .text }}</a>{{ else }}{{ .text }}{{ end }}
                 </div>
               {{ end }}
               {{ with .detail }}<p class="explanatory">{{ . }}</p>{{ end }}
