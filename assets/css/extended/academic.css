@@ -76,7 +76,7 @@ body.list { background: #fbfcfa; }
 
 .academic-intro {
     display: grid;
-    grid-template-columns: clamp(160px, 19vw, 195px) minmax(0, 1fr);
+    grid-template-columns: clamp(135px, 15vw, 155px) minmax(0, 1fr);
     align-items: start;
     gap: clamp(20px, 3vw, 40px);
 }
@@ -94,12 +94,12 @@ body.list { background: #fbfcfa; }
 }
 .academic-intro-text { min-width: 0; }
 .academic-intro .academic-intro-text h1 {
-    font-size: clamp(1.34rem, 2vw, 1.58rem);
+    font-size: clamp(1.34rem, 2vw, 1.58rem) !important;
     font-weight: 700;
     letter-spacing: -0.025em;
     line-height: 1.2;
     color: var(--darkcolor);
-    margin: 0 0 1.05em;
+    margin: 0 0 1.15em !important;
 }
 .academic-bio { margin: 0; }
 
@@ -182,7 +182,7 @@ body.list { background: #fbfcfa; }
 
 @media (max-width: 560px) {
     .academic-intro { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
-    .academic-identity { width: clamp(160px, 50vw, 195px); margin-inline: auto; }
+    .academic-identity { width: clamp(120px, 40vw, 155px); margin-inline: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
