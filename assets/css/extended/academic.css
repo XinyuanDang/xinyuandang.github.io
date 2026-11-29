@@ -76,7 +76,7 @@ body.list { background: #fbfcfa; }
 
 .academic-intro {
     display: grid;
-    grid-template-columns: clamp(150px, 19vw, 200px) minmax(0, 1fr);
+    grid-template-columns: clamp(185px, 23vw, 235px) minmax(0, 1fr);
     align-items: start;
     gap: clamp(20px, 3vw, 40px);
 }
@@ -178,7 +178,7 @@ body.list { background: #fbfcfa; }
 
 @media (max-width: 560px) {
     .academic-intro { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
-    .academic-identity { width: clamp(145px, 38vw, 190px); margin-inline: auto; }
+    .academic-identity { width: clamp(180px, 55vw, 235px); margin-inline: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -266,10 +266,10 @@ ol.citation-list li::marker { color: #56635d; font-size: var(--record-size); }
 .academic-body a::after { content: none !important; display: none !important; background: none !important; }
 
 
-.academic-contact{border:0;margin-top:0;padding:0;opacity:0;max-height:0;overflow:hidden;pointer-events:none;transition:opacity .22s ease,max-height .28s ease,margin-top .22s ease}
+.academic-contact{border:0;margin-top:6rem;padding:.15rem 0 .25rem .75rem}
 .academic-contact h3{color:#53615c;font-size:.82rem;font-weight:650;margin:0 0 .28rem}
 .academic-contact a{display:flex;align-items:center;gap:.45rem;white-space:nowrap;color:#465651;font-size:.81rem;line-height:1.25;padding:.24rem .45rem;text-decoration:none}
 .academic-contact a:hover{color:var(--darkcolor)}
 .academic-contact svg{display:block;width:15px;height:15px;flex:0 0 15px}
 
-.academic-home.show-contact .academic-contact{opacity:1;max-height:24rem;margin-top:6rem;padding:.15rem 0 .25rem .75rem;pointer-events:auto}
+.academic-intro .academic-identity h1 { font-weight: 700; }
