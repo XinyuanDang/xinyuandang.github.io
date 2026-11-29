@@ -36,9 +36,11 @@
         <img src="{{ .imageUrl | relURL }}" alt="{{ cond $zh "党新元照片" .imageTitle }}"
              width="{{ .imageWidth }}" height="{{ .imageHeight }}">
         {{ end }}
-        <h1>{{ cond $zh "党新元 博士" "Dr. Xinyuan Dang" }}</h1>
       </div>
-      <div class="academic-bio explanatory">{{ .Content }}</div>
+      <div class="academic-intro-text">
+        <h1>{{ cond $zh "党新元 博士" "Dr. Xinyuan Dang" }}</h1>
+        <div class="academic-bio explanatory">{{ .Content }}</div>
+      </div>
     </header>
 
     {{ range $sections }}
