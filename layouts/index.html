@@ -31,16 +31,15 @@
       {{ end }}
     </nav>
     <header class="academic-intro">
-      {{ with site.Params.profileMode }}
-      <img src="{{ .imageUrl | relURL }}" alt="{{ cond $zh "党新元照片" .imageTitle }}"
-           width="{{ .imageWidth }}" height="{{ .imageHeight }}">
-      {{ end }}
-      <div>
+      <div class="academic-identity">
+        {{ with site.Params.profileMode }}
+        <img src="{{ .imageUrl | relURL }}" alt="{{ cond $zh "党新元照片" .imageTitle }}"
+             width="{{ .imageWidth }}" height="{{ .imageHeight }}">
+        {{ end }}
         <h1>{{ cond $zh "党新元 博士" "Dr. Xinyuan Dang" }}</h1>
-        {{ partial "social_icons.html" (dict) }}
       </div>
+      <div class="academic-bio explanatory">{{ .Content }}</div>
     </header>
-    <div class="academic-bio explanatory">{{ .Content }}</div>
 
     {{ range $sections }}
     <section class="academic-section" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
