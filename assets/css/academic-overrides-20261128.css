@@ -13,11 +13,11 @@
 .academic-identity{display:flex;flex-direction:column;align-items:center}
 .academic-intro img{display:block;width:100%;height:auto;border-radius:9px}
 .academic-bio{margin:0}
-@media(max-width:560px){.academic-intro{grid-template-columns:minmax(0,1fr);gap:1.1rem}.academic-identity{width:clamp(145px,38vw,190px);margin-inline:auto}}
-.academic-intro{grid-template-columns:clamp(160px,19vw,195px) minmax(0,1fr)}
+@media(max-width:560px){.academic-intro{grid-template-columns:minmax(0,1fr);gap:1.1rem}.academic-identity{width:clamp(120px,40vw,155px);margin-inline:auto}}
+.academic-intro{grid-template-columns:clamp(135px,15vw,155px) minmax(0,1fr)}
 .academic-contact{border:0;margin-top:6rem;padding:.15rem 0 .25rem .75rem;opacity:1;max-height:none;overflow:visible;pointer-events:auto;transition:none}
 
 @media(max-width:560px){.academic-intro{grid-template-columns:minmax(0,1fr);gap:1.1rem}}
 .academic-intro-text{min-width:0}
-.academic-intro .academic-intro-text h1{font-size:clamp(1.34rem,2vw,1.58rem);font-weight:700;letter-spacing:-.025em;line-height:1.2;color:var(--darkcolor);margin:0 0 1.05em}
-@media(max-width:560px){.academic-identity{width:clamp(160px,50vw,195px);margin-inline:auto}}
+.academic-intro .academic-intro-text h1{font-size:clamp(1.34rem,2vw,1.58rem)!important;font-weight:700;letter-spacing:-.025em;line-height:1.2;color:var(--darkcolor);margin:0 0 1.15em!important}
+@media(max-width:560px){.academic-identity{width:clamp(120px,40vw,155px);margin-inline:auto}}
