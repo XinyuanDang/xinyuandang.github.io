@@ -93,5 +93,12 @@
     updateLanguageLink();
     window.addEventListener("hashchange", updateLanguageLink);
   }
+  const academicHome = document.querySelector(".academic-home");
+  const educationSection = document.getElementById("education");
+  if (academicHome && educationSection) {
+    const updateContact = () => academicHome.classList.toggle("show-contact", educationSection.getBoundingClientRect().top <= 96);
+    updateContact();
+    window.addEventListener("scroll", updateContact, { passive: true });
+  }
 </script>
 {{ end }}
