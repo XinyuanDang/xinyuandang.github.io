@@ -6,3 +6,5 @@
 .academic-contact a{display:flex;align-items:center;gap:.45rem;white-space:nowrap;color:#465651;font-size:.81rem;line-height:1.25;padding:.24rem .45rem;text-decoration:none}
 .academic-contact a:hover{color:var(--darkcolor)}
 .academic-contact svg{display:block;width:15px;height:15px;flex:0 0 15px}
+
+.academic-home.show-contact .academic-contact{opacity:1;max-height:24rem;margin-top:2.8rem;padding:.15rem 0 .25rem .75rem;pointer-events:auto}
