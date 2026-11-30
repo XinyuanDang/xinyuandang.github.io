@@ -278,3 +278,5 @@ ol.citation-list li::marker { color: #56635d; font-size: var(--record-size); }
 .academic-contact a{display:flex;align-items:center;gap:.45rem;white-space:nowrap;color:#465651;font-size:.81rem;line-height:1.25;padding:.24rem .45rem;text-decoration:none}
 .academic-contact a:hover{color:var(--darkcolor)}
 .academic-contact svg{display:block;width:15px;height:15px;flex:0 0 15px}
+
+html[lang="zh-Hans"] .academic-intro img { object-fit: contain; }
