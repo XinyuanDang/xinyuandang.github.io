@@ -21,3 +21,5 @@
 .academic-intro-text{min-width:0}
 .academic-intro .academic-intro-text h1{font-size:clamp(1.34rem,2vw,1.58rem)!important;font-weight:700;letter-spacing:-.025em;line-height:1.2;color:var(--darkcolor);margin:0 0 .7lh!important}
 @media(max-width:560px){.academic-identity{width:clamp(120px,40vw,155px);margin-inline:auto}}
+
+html[lang="zh-Hans"] .academic-intro img { object-fit: contain; }
