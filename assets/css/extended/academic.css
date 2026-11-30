@@ -93,8 +93,7 @@ body.list { background: #fbfcfa; }
     width: 100%;
     height: 100%;
     border-radius: 9px;
-    object-fit: cover;
-    object-position: center;
+    object-fit: fill;
 }
 .academic-intro-text { min-width: 0; }
 .academic-intro .academic-intro-text h1 {
