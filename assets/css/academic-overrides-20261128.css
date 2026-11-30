@@ -11,7 +11,7 @@
 .academic-toc ul{border:0!important}
 .academic-intro{display:grid!important;grid-template-columns:clamp(150px,19vw,200px) minmax(0,1fr);align-items:start;gap:clamp(20px,3vw,40px)}
 .academic-identity{position:relative;min-height:0;overflow:hidden}
-.academic-intro img{position:absolute;inset:0;display:block;width:100%;height:100%;border-radius:9px;object-fit:cover;object-position:center}
+.academic-intro img{position:absolute;inset:0;display:block;width:100%;height:100%;border-radius:9px;object-fit:fill}
 .academic-bio{margin:0}
 @media(max-width:560px){.academic-intro{grid-template-columns:minmax(0,1fr);gap:1.1rem}.academic-identity{width:clamp(120px,40vw,155px);margin-inline:auto;aspect-ratio:128/156}}
 .academic-intro{grid-template-columns:clamp(135px,15vw,155px) minmax(0,1fr);align-items:stretch}
