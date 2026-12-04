@@ -68,6 +68,9 @@
     - title: '**UKCMB**（英国建筑水分研究学会）与 **TWG 1**（水分监测和数值模拟技术委员会）'
       role: 委员/成员
       url: https://ukcmb.org/?team=xinyuan-dang
+    - title: '**ICOMOS Ireland NSCES+CC**（国际古迹遗址理事会爱尔兰国家委员会能源、可持续与气候变化科学委员会）'
+      role: 成员
+      url: https://icomos.ie/energy-sustainability-nces/
   - title: 作为专业成员
     entries:
     - title: '**ICOMOS**（国际古迹遗址理事会）'
@@ -136,6 +139,7 @@
       title: '**Elsevier**'
       journals:
       - Building and Environment
+      - Energy and Buildings
       - Habitat International
       - Journal of Building Engineering
       - Journal of Cleaner Production
